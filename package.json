@@ -1,9 +1,12 @@
 {
-  "name": "webpage-screenshot-mcp",
+  "name": "@iflow-mcp/webpage-screenshot-mcp",
   "version": "1.0.0",
   "description": "MCP server for capturing screenshots of web pages",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "webpage-screenshot-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js"
